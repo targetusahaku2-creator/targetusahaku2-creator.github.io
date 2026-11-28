@@ -2,7 +2,7 @@
       "relation": ["delegate_permission/common.handle_all_urls"],
       "target": {
         "namespace": "android_app",
-        "package_name": "io.github.targetusahaku2_creator.twa",
-        "sha256_cert_fingerprints": ["8E:67:04:EA:A1:BA:B0:E0:1B:4A:C0:7B:17:CF:6F:44:1B:79:33:F8:C8:F2:6A:5D:E7:14:58:B2:F1:1E:EB:48"]
+        "package_name": "id.warungsedulur.app",
+        "sha256_cert_fingerprints": ["FE:98:1E:C6:D7:6D:DB:30:FF:FF:66:AE:5E:EF:18:54:74:D6:05:AA:42:4A:03:03:E2:CA:8F:2D:B9:7C:2F:E7"]
       }
     }]
